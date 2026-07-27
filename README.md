@@ -1,15 +1,16 @@
-# Assignment 5 - AWS CodeCommit
+# Assignment 5 - Version Control and Collaboration with GitHub
 
-This repository demonstrates version control and collaboration using AWS CodeCommit and Git.
+This repository demonstrates version control and collaboration using Git and GitHub.
 
 ## Activities Completed
 
-- Created an AWS CodeCommit repository
+- Created a GitHub repository
 - Configured Git
-- Cloned the repository
-- Created files
-- Committed changes
-- Pushed changes to CodeCommit
-- Pulled changes from CodeCommit
+- Cloned the GitHub repository
+- Created and modified files
+- Committed changes using Git
+- Pushed changes to GitHub
+- Pulled changes from GitHub
 - Created and pushed a branch
 - Created a pull request
+- Merged changes into the main branch
